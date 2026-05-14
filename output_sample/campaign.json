@@ -1,0 +1,144 @@
+{
+  "product": {
+    "url": "file:///C:/Users/rafae/OneDrive/Documentos/Rafa/Trabalho/Plexo/agents/review-based-creatives/examples/sample_product.html",
+    "title": "Cafe Especial Aurora - Loja Aurora",
+    "product_name": "Cafe Especial Aurora",
+    "product_image": "https://example.com/cafe-aurora.png",
+    "logo_url": "https://example.com/favicon.png",
+    "colors": [
+      "#245c4f",
+      "#d89b2b"
+    ],
+    "reviews": [
+      {
+        "text": "Comprei sem muita expectativa e me surpreendeu. O aroma e a qualidade sao excelentes, virou meu cafe de todos os dias.",
+        "author": "Mariana",
+        "rating": 5.0,
+        "title": "",
+        "source": "json-ld",
+        "score": 14.2,
+        "angle": "Prova de qualidade"
+      },
+      {
+        "text": "A entrega chegou rapido e muito bem embalada. Produto lindo, fresco e com gosto de cafeteria em casa.",
+        "author": "Lucas",
+        "rating": 5.0,
+        "title": "",
+        "source": "json-ld",
+        "score": 11.25,
+        "angle": "Entrega e experiencia"
+      },
+      {
+        "text": "Comprei para presentear meu pai e foi um acerto. Ele amou e ja pediu para comprar de novo.",
+        "author": "Renata",
+        "rating": 5.0,
+        "title": "",
+        "source": "json-ld",
+        "score": 9.0,
+        "angle": "Presente certeiro"
+      },
+      {
+        "text": "Gostei bastante do produto, o sabor e equilibrado e recomendo para quem quer um cafe especial facil de preparar.",
+        "author": "Diego",
+        "rating": 4.0,
+        "title": "",
+        "source": "json-ld",
+        "score": 6.4,
+        "angle": "Compra sem arrependimento"
+      }
+    ]
+  },
+  "brand": {
+    "primary_color": "#245c4f",
+    "secondary_color": "#d89b2b",
+    "accent_color": "#16a34a",
+    "text_color": "#ffffff",
+    "background_color": "#ffffff",
+    "logo_url": "https://example.com/favicon.png"
+  },
+  "selected_reviews": [
+    {
+      "text": "Comprei sem muita expectativa e me surpreendeu. O aroma e a qualidade sao excelentes, virou meu cafe de todos os dias.",
+      "author": "Mariana",
+      "rating": 5.0,
+      "title": "",
+      "source": "json-ld",
+      "score": 14.2,
+      "angle": "Prova de qualidade"
+    },
+    {
+      "text": "A entrega chegou rapido e muito bem embalada. Produto lindo, fresco e com gosto de cafeteria em casa.",
+      "author": "Lucas",
+      "rating": 5.0,
+      "title": "",
+      "source": "json-ld",
+      "score": 11.25,
+      "angle": "Entrega e experiencia"
+    },
+    {
+      "text": "Comprei para presentear meu pai e foi um acerto. Ele amou e ja pediu para comprar de novo.",
+      "author": "Renata",
+      "rating": 5.0,
+      "title": "",
+      "source": "json-ld",
+      "score": 9.0,
+      "angle": "Presente certeiro"
+    }
+  ],
+  "creatives": [
+    {
+      "slug": "creative-1",
+      "angle": "Prova de qualidade",
+      "headline": "Qualidade que aparece no primeiro uso",
+      "body": "Cafe Especial Aurora validado por quem ja recebeu em casa.",
+      "proof": "Comprei sem muita expectativa e me surpreendeu. O aroma e a qualidade sao excelentes, virou meu cafe de todos os dias.",
+      "cta": "Comprar agora",
+      "review": {
+        "text": "Comprei sem muita expectativa e me surpreendeu. O aroma e a qualidade sao excelentes, virou meu cafe de todos os dias.",
+        "author": "Mariana",
+        "rating": 5.0,
+        "title": "",
+        "source": "json-ld",
+        "score": 14.2,
+        "angle": "Prova de qualidade"
+      },
+      "image_path": null
+    },
+    {
+      "slug": "creative-2",
+      "angle": "Entrega e experiencia",
+      "headline": "Da entrega ao uso, uma experiencia completa",
+      "body": "Cafe Especial Aurora com experiencia de compra aprovada.",
+      "proof": "A entrega chegou rapido e muito bem embalada. Produto lindo, fresco e com gosto de cafeteria em casa.",
+      "cta": "Comprar agora",
+      "review": {
+        "text": "A entrega chegou rapido e muito bem embalada. Produto lindo, fresco e com gosto de cafeteria em casa.",
+        "author": "Lucas",
+        "rating": 5.0,
+        "title": "",
+        "source": "json-ld",
+        "score": 11.25,
+        "angle": "Entrega e experiencia"
+      },
+      "image_path": null
+    },
+    {
+      "slug": "creative-3",
+      "angle": "Presente certeiro",
+      "headline": "Um presente que acerta em cheio",
+      "body": "Cafe Especial Aurora para transformar intencao em acerto.",
+      "proof": "Comprei para presentear meu pai e foi um acerto. Ele amou e ja pediu para comprar de novo.",
+      "cta": "Comprar para presentear",
+      "review": {
+        "text": "Comprei para presentear meu pai e foi um acerto. Ele amou e ja pediu para comprar de novo.",
+        "author": "Renata",
+        "rating": 5.0,
+        "title": "",
+        "source": "json-ld",
+        "score": 9.0,
+        "angle": "Presente certeiro"
+      },
+      "image_path": null
+    }
+  ]
+}
